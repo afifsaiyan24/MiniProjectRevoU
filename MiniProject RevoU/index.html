@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Kegiatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>    
+    <div class="wrapper">
+        <h1>Daftar Kegiatan ✨</h1>
+        <div class="area-input">
+            <input type="text" id="inputTodo" placeholder="Tambah tugas"/>
+            <input type="date" id="inputTanggal"/>
+            <button id="tmblTambah">+</button>
+        </div>
+        <div class="kontrol">
+            <select id="filter">
+                <option value="semua">Semua</option>
+                <option value="tertunda">Tertunda</option>
+                <option value="sudah">Sudah</option>
+            </select>
+            <button id="hapusSemua">Hapus Semua</button>
+        </div>
+
+        <table>
+            <thead>
+               <tr>
+                <th>Tugas</th>
+                <th>Tenggat Waktu</th>
+                <th>Status</th>
+                <th>Aksi</th>
+               </tr> 
+            </thead>
+            <tbody id="daftarTodo"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>   
+</body>
+</html>
